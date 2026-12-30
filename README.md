@@ -98,17 +98,17 @@ This dashboard focuses on transaction performance, card category analysis and re
 
 ## Week-over-Week (WoW) Performance
 - Revenue Decreased by **12.8%** compared to the previous week.
-- Total Transaction Amount decreased by **13.48%** compared to the previous week..
+- Total Transaction Amount decreased by **13.48%** compared to the previous week.
 - Total Transaction Count decreased by **11.00%** compared to the previous week.
-- Active Customer Count decreased by **15.90%** compared to the previous week..
+- Active Customer Count decreased by **15.90%** compared to the previous week.
   
 ## Year-to-Date (YTD) Performance
-- Overall Revenue: **55M**
+- Overall Revenue: **55M** (including Interest Earned and Annual Fees)
 - Total Interest: **8M**
 - Total Transaction Amount: **45M**
 - Male Customer Revenue: **30M** 
 - Female Customer Revenue: **25M** 
-- Blue & Silver Card Contribution: **96.08%** of overall transactions.
+- Blue & Silver Card Contribution: **96.08%** of Total Transaction Volume.
 - TX, NY & CA Contribution: **68.98%** of overall revenue.
 - Overall Delinquency Rate: **6.07%**
 
