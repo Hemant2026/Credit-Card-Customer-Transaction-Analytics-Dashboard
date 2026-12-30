@@ -86,11 +86,11 @@ This dashboard focuses on transaction performance, card category analysis and re
 
 ## Dashboard Screenshots
 
-<img width="1327" height="745" alt="Credit Crad transaction Report" src="https://github.com/user-attachments/assets/7bd19807-a9f0-4c2f-a19f-c8faf98473ea" />
-<br><br>
-<img width="1322" height="742" alt="Credit Card Customer Report" src="https://github.com/user-attachments/assets/d88cd406-f47a-4307-bd57-ecda5d5890d9" />
-<br><br>
-<img width="1187" height="722" alt="Key Analysis Performed" src="https://github.com/user-attachments/assets/2f64e2d0-9c47-422d-b6ed-cfa5c017f627" />
+![Credit Card Customer Report](Credit_Card_Customer_Report.jpg)
+
+![Credit Card Transaction Report](Credit_Card_Transaction_Report.jpg)
+
+![Key Analysis Performed](Key_Analysis_Performed)
 
 
 ## Key Analysis Performed
