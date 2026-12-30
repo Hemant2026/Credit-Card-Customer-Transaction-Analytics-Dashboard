@@ -86,11 +86,11 @@ This dashboard focuses on transaction performance, card category analysis and re
 
 ## Dashboard Screenshots
 
-![Credit Card Customer Report](Credit_Card_Customer_Report.jpg)
+![Credit_Card_Customer_Report](Credit_Card_Customer_Report.jpg)
 
-![Credit Card Transaction Report](Credit_Card_Transaction_Report.jpg)
+![Credit_Card_Transaction Report](Credit_Card_Transaction_Report.jpg)
 
-![Key Analysis Performed](Key_Analysis_Performed)
+![Key_Analysis_Performed](Key_Analysis_Performed)
 
 
 ## Key Analysis Performed
